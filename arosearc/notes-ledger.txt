@@ -1,0 +1,3 @@
+# arosearc notes ledger. One note per line, in the order they were made. Lines starting with # are comments.
+# Each line is a JSON record: id (the note's SHA-256 fingerprint), song (the address after /arosearc/), received_utc, received_central, name, text, mark.
+# The time is stamped automatically when the note is made. The fingerprint covers the time, so a changed time no longer matches its id.
