@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://joshtunes.com/arosearc/turnsn21">
 <meta property="og:image" content="https://joshtunes.com/arosearc/turnsn21/cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="../style.css?v=2">
+<link rel="stylesheet" href="../style.css?v=3">
 </head>
 <body>
 <!--
@@ -27,11 +27,21 @@
   There is no message or story on purpose: people with the pen add those over time.
 -->
 <a class="skip" href="#main">Skip to the song</a>
-<header class="site"><a class="wordmark" href="../">arosearc</a></header>
+<header class="site"><a class="wordmark" href="../"><span>a</span><span>rose</span><span>arc</span></a></header>
 
 <main id="main">
   <section class="hero">
-    <img class="cover" src="cover.jpg" width="1200" height="1200" alt="Album art for Turns Into One: a white, brush-drawn snowflake with a rose at its center, on dusty mauve.">
+  <div class="stage">
+  <img class="cover" src="cover.jpg" width="1200" height="1200" alt="Album art for Turns Into One: a white, brush-drawn snowflake with a rose at its center, on dusty mauve.">
+    <div class="player" data-player hidden>
+      <button type="button" class="play" data-play aria-label="Play">
+        <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+        <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+      </button>
+      <span class="time"><span data-now>0:00</span> / <span data-total>3:19</span></span>
+      <input class="seek" data-seek type="range" min="0" max="1000" value="0" step="1" aria-label="Seek within the song">
+    </div>
+  </div>
     <p class="eyebrow">Song 1 of 82</p>
     <h1>Turns Into One</h1>
     <p class="date">
@@ -43,7 +53,7 @@
   <!-- VIDEO (optional): when a song has a music video, Claude adds it right here, above the audio player.
        It sits in a rounded 16:9 frame (style.css, ".video"). Nothing to do for a song without one. -->
 
-  <audio controls preload="none" src="song.mp3">
+  <audio controls preload="metadata" src="song.mp3" data-audio>
     Your browser cannot play this file here. You can
     <a href="song.mp3">open the song directly</a>.
   </audio>
@@ -160,6 +170,6 @@ me and you</pre>
 <footer class="site">
   <a href="../about/">About</a> &middot; <a href="https://joshtunes.com">joshtunes.com</a>
 </footer>
-<script src="../site.js" defer></script>
+<script src="../site.js?v=3" defer></script>
 </body>
 </html>
