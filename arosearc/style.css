@@ -194,7 +194,7 @@ audio { width: 100%; margin: 0.5rem 0; }
 .player.is-playing .i-play { display: none; }
 .player.is-playing .i-pause { display: block; }
 .player .time {
-  position: absolute; left: 5.1rem; bottom: 2.35rem;
+  position: absolute; right: 0.9rem; bottom: 1.25rem;
   font-family: var(--sans); font-size: 0.8rem; letter-spacing: 0.03em;
   color: #fff; background: rgba(29, 27, 46, 0.55);
   padding: 0.2rem 0.6rem; border-radius: 999px;
@@ -206,8 +206,8 @@ audio { width: 100%; margin: 0.5rem 0; }
   position: absolute; left: 0; right: 0; bottom: 0;
   width: 100%; height: 1.1rem; margin: 0; background: transparent; cursor: pointer;
 }
-.player .seek::-webkit-slider-runnable-track { height: 5px; background: linear-gradient(to right, var(--sun) var(--p), rgba(255, 255, 255, 0.55) var(--p)); border-radius: 3px; }
-.player .seek::-moz-range-track { height: 5px; background: linear-gradient(to right, var(--sun) var(--p), rgba(255, 255, 255, 0.55) var(--p)); border-radius: 3px; }
+.player .seek::-webkit-slider-runnable-track { height: 5px; background: linear-gradient(to right, #77737f var(--p), rgba(255, 255, 255, 0.6) var(--p)); border-radius: 3px; }
+.player .seek::-moz-range-track { height: 5px; background: linear-gradient(to right, #77737f var(--p), rgba(255, 255, 255, 0.6) var(--p)); border-radius: 3px; }
 .player .seek::-webkit-slider-thumb { -webkit-appearance: none; width: 13px; height: 13px; margin-top: -4px; border-radius: 50%; background: #fffaf0; border: 0; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4); }
 .player .seek::-moz-range-thumb { width: 13px; height: 13px; border-radius: 50%; background: #fffaf0; border: 0; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4); }
 .player .play:focus-visible, .player .seek:focus-visible { outline: 3px solid #fffaf0; outline-offset: 2px; }
