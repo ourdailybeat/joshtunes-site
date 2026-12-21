@@ -9,7 +9,13 @@
 <meta name="theme-color" content="#14122a" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://joshtunes.com/arosearc/turnsn21">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314122a'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23f2b25c'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="../style.css">
+<meta property="og:type" content="music.song">
+<meta property="og:title" content="Turns Into One">
+<meta property="og:description" content="Song 1 of 82, released December 21, 2026, the winter solstice.">
+<meta property="og:url" content="https://joshtunes.com/arosearc/turnsn21">
+<meta property="og:image" content="https://joshtunes.com/arosearc/turnsn21/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../style.css?v=2">
 </head>
 <body>
 <!--
@@ -25,6 +31,7 @@
 
 <main id="main">
   <section class="hero">
+    <img class="cover" src="cover.jpg" width="1200" height="1200" alt="Album art for Turns Into One: a white, brush-drawn snowflake with a rose at its center, on dusty mauve.">
     <p class="eyebrow">Song 1 of 82</p>
     <h1>Turns Into One</h1>
     <p class="date">
@@ -40,10 +47,6 @@
     Your browser cannot play this file here. You can
     <a href="song.mp3">open the song directly</a>.
   </audio>
-  <p class="hint">
-    The full-quality master (WAV) lives on the
-    <a href="https://archive.org/details/arosearc-2026-12-21">Internet Archive</a>.
-  </p>
 
   <h2>Lyrics</h2>
   <pre class="lyrics">There within the vine
@@ -101,6 +104,23 @@ me and you</pre>
   <h2>Carved notes</h2>
   <!-- TO ADD A NOTE: make it with tools/mark-pad.html. Paste its piece 1 on a new line between the <ol> and </ol>
        tags below, and add its ledger line 2 to arosearc/notes-ledger.txt. If you add a note, delete "No carvings yet." -->
+  <svg aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden">
+    <defs>
+      <!-- "chisel": a flat nib held at an angle, with chipped, grainy edges. Used by the carved marks. -->
+      <filter id="chisel" filterUnits="userSpaceOnUse" x="0" y="0" width="100" height="100" color-interpolation-filters="sRGB">
+        <feOffset in="SourceGraphic" dx="-2.2" dy="2.2" result="a"/>
+        <feOffset in="SourceGraphic" dx="-1.1" dy="1.1" result="b"/>
+        <feOffset in="SourceGraphic" dx="1.1" dy="-1.1" result="c"/>
+        <feOffset in="SourceGraphic" dx="2.2" dy="-2.2" result="d"/>
+        <feMerge result="nib"><feMergeNode in="a"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/><feMergeNode in="c"/><feMergeNode in="d"/></feMerge>
+        <feTurbulence type="fractalNoise" baseFrequency="0.55" numOctaves="2" seed="4" result="noise"/>
+        <feDisplacementMap in="nib" in2="noise" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="rough"/>
+        <feTurbulence type="fractalNoise" baseFrequency="1.3" numOctaves="1" seed="9" result="grain"/>
+        <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -8 5.6" result="speck"/>
+        <feComposite in="rough" in2="speck" operator="in"/>
+      </filter>
+    </defs>
+  </svg>
   <ol class="notes">
   </ol>
   <p>No carvings yet.</p>
@@ -123,6 +143,8 @@ me and you</pre>
     <dl>
       <dt>Internet Archive</dt>
       <dd><a href="https://archive.org/details/arosearc-2026-12-21">arosearc-2026-12-21</a></dd>
+      <dt>Full-quality master</dt>
+      <dd>The studio master (WAV) is kept on the Internet Archive page above.</dd>
       <dt>DOI</dt>
       <dd>being issued; this line is updated when it arrives</dd>
       <dt>SHA-256 fingerprint</dt>
